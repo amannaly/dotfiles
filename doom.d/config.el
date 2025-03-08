@@ -185,7 +185,7 @@ will not be modified."
                        :height 1.05
                        :foreground "#ABABFF")
    (set-face-attribute 'org-level-5 nil
-                       :foreground "#2843FB")
+                       :foreground "#97bfc7")
    (set-face-attribute 'org-date nil
                        :foreground "#ECBE7B"
                        :height 0.8)
