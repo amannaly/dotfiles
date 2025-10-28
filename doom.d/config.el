@@ -202,3 +202,11 @@ will not be modified."
 
 ;; don't ask for confirmation with quitting.
 (setq confirm-kill-emacs nil)
+
+(after! evil-escape
+  ;; Set the key sequence back to "jk" explicitly (if it was changed)
+  (setq evil-escape-key-sequence "jk")
+
+  ;; Try increasing the delay. The default is around 0.15.
+  ;; A value of 0.3 or 0.4 seconds might be necessary.
+  (setq evil-escape-delay 0.3))
