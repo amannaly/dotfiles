@@ -210,3 +210,6 @@ will not be modified."
   ;; Try increasing the delay. The default is around 0.15.
   ;; A value of 0.3 or 0.4 seconds might be necessary.
   (setq evil-escape-delay 0.3))
+
+; autocomplete has become slow in emacs 30.2
+(setq company-idle-delay 1.5)
