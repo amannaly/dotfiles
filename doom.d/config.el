@@ -64,11 +64,8 @@
 
 
 ;; map SPC s r to org-rifle
-(map! :after org
-      :map org-mode-map
-      :leader
-      :prefix ("s" . "+search")
-      :desc "Rifle agenda files" "r" #'helm-org-rifle-agenda-files)
+(map! :leader
+      :desc "Rifle agenda files" "s r" #'helm-org-rifle-agenda-files)
 
 
 ;; add CREATED property to an entry with the current timestamp.
@@ -213,3 +210,6 @@ will not be modified."
 
 ; autocomplete has become slow in emacs 30.2
 (setq company-idle-delay 1.5)
+
+;; Set width of line number gutter at the start to prevent the jitter caused during scrolling.
+(setq display-line-numbers-width-start t)
